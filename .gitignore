@@ -38,3 +38,5 @@ download_pin.ps1
 run_fulltime.bat
 *_result.txt
 *_progress.txt
+
+.vercel
